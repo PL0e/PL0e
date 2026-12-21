@@ -26,6 +26,7 @@ Real, working workflows with real test runs and screenshots, not just diagrams.
 | [Daily YouTube Short pipeline](https://github.com/PL0e/youtube-shorts-automation-n8n) | n8n · Gemini · Python · FFmpeg | Production case study: idea queue → AI script → quality gate → approval email → video build |
 
 ## 🔎 SEO & GEO
+- 🆕 **[SEO + GEO Page Checker](https://seo-geo-checker-3y0m.onrender.com/)** (free tool): paste a URL to see it as a Google result and as an AI-answer quote, with "Ready for Google" and "Ready for AI answers" scores and a prioritized fix list. Python + Gradio, about 30 rule-based checks incl. AI-crawler access in robots.txt. [Code](https://github.com/PL0e/seo-geo-checker) · [Hugging Face](https://huggingface.co/spaces/Wellied123/seo-geo-checker)
 - Remote **SEO / GEO specialist** for a SaaS company: technical SEO audits, CMS and site-structure work in Framer, help-center content, and tracking how AI assistants (ChatGPT, Perplexity, Gemini) mention the brand.
 - Built an **AI search tracker** in n8n that asks AI models buyer questions every week and scores whether a client's site gets cited.
 - Website work for small businesses on **Zoho Sites, Shopify and WordPress**: page builds, on-page SEO, schema, speed.
